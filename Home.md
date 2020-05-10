@@ -16,7 +16,7 @@
 # -tcp westwood tuneup
 
 # *CPU GOVERNOR
-# -elementalX
+# -elementalX v2
 # -relaxed
 # -chill
 # -electron
