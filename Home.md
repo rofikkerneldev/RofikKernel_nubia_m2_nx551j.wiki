@@ -1,103 +1,106 @@
-Kernel for msm8953 devices
+### ## Kernel for msm8953 devices
 
-Hy my name Abdur Rofik aKa rsoft3d, i see currently no active development for Nubia M2, i interested to bring my device alive with added some Modification kernel and Share with you.
+### ## Hy my name Abdur Rofik aKa rsoft3d, i see currently no active development for Nubia M2, i interested to bring my device alive with added some Modification kernel and Share with you.
 
-RofikKernel is Kernel for ZTE Nubia M2 (nx551j) focussed on add more features not available on Stock kernel
+### ## RofikKernel is Kernel for ZTE Nubia M2 (nx551j) focussed on add more features not available on Stock kernel
 
-kernel is focussed on Android 9 (PIE) and 8 (OREO)  roms
+### ## kernel is focussed on Android 9 (PIE) and 8 (OREO)  roms
 
--LineageOS 16
--Ressurection Remix 7.0.2 (Tested by Me)
+### ## -LineageOS 16
+### ## -Ressurection Remix 7.0.2 (Tested by Me)
 
-To Enable/Switch some Addtional Feature of this kernel :
--Your Phone must be Rooted 
-- Use Kernel Editor (Like SmartPack Kernel manager (tested by me))
-Note : not all kernel editor support read feature this kernel outside list uphead
+### ## To Enable/Switch some Addtional Feature of this kernel :
+### ## -Your Phone must be Rooted 
+### ## - Use Kernel Editor (Like SmartPack Kernel manager (tested by me))
+### ## Note : not all kernel editor support read feature this kernel outside list uphead
 
-How to  flash this kernel :
-- I recommend you to backup /Boot partition in TWRP, if something goes wrong you can Restore it
-- Download zip file
-- Install in twp without Wipe data needed
--Reboot
+### ## How to  flash this kernel :
+### ## - I recommend you to backup /Boot partition in TWRP, if something goes wrong you can Restore it
+### ## - Download zip file
+### ## - Install in twp without Wipe data needed
+### ## -Reboot
 
-Version 1.1
+### ## Version 1.1
 
---Major Update
-*OTG
--disable OTG FSM
+### ## --Major Update
+### ## *OTG
+### ## -disable OTG FSM
 
-*FS
--remove Fsync toggle
--Asynchronous-Fsync
-
-
-*ZRAM
--Enable LZ4 algorithm support
-
-*CPU Control
-Add msm8953 voltage control
-
-*CPU GOVERNOR
--elementalX v2
--relaxed
--chill
--electron
--zzmoove
--alucard
--darkness
--nightmare
--yankactive
--intelliactive
--clarity
-
-*HOTPLUG
--alucard
--autosmp
--bricked 
--intelliplug 
--mako 
--msmhotplug 
--msmsleeper 
--thunderplug 
--zendecision
-
-*Display COLOR
--Add KCAL Color Control  (DISABLED)
--Enable Nubia Stock Color enhanced & prep
-
-Version 1.0
---First release
--enable OTG FSM
-- Add Fsync toggle
- - Add Adreno Idler
- - Add Powersuspend
- -Blu_active CPU Governors
- -FIOPS, MAPLE & ZEN I/O Scheduler
- - Enable TCP Congestion Algorithms : westwood , highspeed , bic ,dctcp,hybia,htcp,vegas,veno,scalable,ip,yeah,illinois
+### ## *FS
+### ## -remove Fsync toggle
+### ## -Asynchronous-Fsync
 
 
+### ## *ZRAM
+### ## -Enable LZ4 algorithm support
 
-Thanks & Credit to :
-Allah S.W.T
+### ## *CPU Control
+### ## Add msm8953 voltage control
 
-@highwaystar_ru for LOS 16.0 & Kernel Source
-@ztemt for NubiaM2 6.0 Kernel
-@otonieru for ASAGAO Kernel
-@arter97 for Adreno Idler
-@faux123& @savoca  for Powersuspend,Asynchronous-Fsync,kcal color control
-@eng.stk for Blu_active Governor
-@franciscofranco for Fsync Toggle & mako hotplug
-@frap129 io/cpugovernor
-Brandon Berhent for zen IO & zen hotplug
-Jens Axboe, Shaohua Li for FIOS IO
-optimumpr &  virtvoid voltage control
-@alucard_24 cpu&hotplug governor
-@Joe Maples @Ryan Andri
-@Aaron Segaert -elemental x
-@Paul Reioux  intelliactive governor
- @ZaneZam,Yank555 and ffolkes
-@myflux  
-@show-p1984 bricked hotplug
-@flar2 msmsleeper
-@mrg666 autoSMP
-varun.chitre15 - thunderplug
+### ## *CPU GOVERNOR
+### ## -elementalX v2
+### ## -relaxed
+### ## -chill
+### ## -electron
+### ## -zzmoove
+### ## -alucard
+### ## -darkness
+### ## -nightmare
+### ## -yankactive
+### ## -intelliactive
+### ## -clarity
+
+### ## *HOTPLUG
+### ## -alucard
+### ## -autosmp
+### ## -bricked 
+### ## -intelliplug 
+### ## -mako 
+### ## -msmhotplug 
+### ## -msmsleeper 
+### ## -thunderplug 
+### ## -zendecision
+
+### ## *Display COLOR
+### ## -Add KCAL Color Control  (DISABLED)
+### ## -Enable Nubia Stock Color enhanced & prep
+
+### ## Version 1.0
+### ## --First release
+### ## -enable OTG FSM
+### ## - Add Fsync toggle
+### ##  - Add Adreno Idler
+### ##  - Add Powersuspend
+### ##  -Blu_active CPU Governors
+### ##  -FIOPS, MAPLE & ZEN I/O Scheduler
+### ##  - Enable TCP Congestion Algorithms : westwood , highspeed , bic ,dctcp,hybia,htcp,vegas,veno,scalable,ip,yeah,illinois
+
+
+
+### ## Thanks & Credit to :
+### ## Allah S.W.T
+
+### ## @highwaystar_ru for LOS 16.0 & Kernel Source
+### ## @ztemt for NubiaM2 6.0 Kernel
+### ## @otonieru for ASAGAO Kernel
+### ## @arter97 for Adreno Idler
+### ## @faux123& @savoca  for Powersuspend,Asynchronous-Fsync,kcal color control
+### ## @eng.stk for Blu_active Governor
+### ## @franciscofranco for Fsync Toggle & mako hotplug
+### ## @frap129 io/cpugovernor
+### ## Brandon Berhent for zen IO & zen hotplug
+### ## Jens Axboe, Shaohua Li for FIOS IO
+### ## optimumpr &  virtvoid voltage control
+### ## @alucard_24 cpu&hotplug governor
+### ## @Joe Maples @Ryan Andri
+### ## @Aaron Segaert -elemental x
+### ## @Paul Reioux  intelliactive governor
+### ##  @ZaneZam,Yank555 and ffolkes
+### ## @myflux  
+### ## @show-p1984 bricked hotplug
+### ## @flar2 msmsleeper
+### ## @mrg666 autoSMP
+### ## varun.chitre15 - thunderplug
+
+***
+### ### 
