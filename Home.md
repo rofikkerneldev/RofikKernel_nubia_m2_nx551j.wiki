@@ -18,8 +18,11 @@
 ### ## - I recommend you to backup /Boot partition in TWRP, if something goes wrong you can Restore it
 ### ## - Download zip file
 ### ## - Install in twp without Wipe data needed
-### ## -Reboot
 
+### ## -Reboot
+1.1.a
+add aio hotplug
+poweroff alarm
 ### ## Version 1.1
 
 ### ## --Major Update
