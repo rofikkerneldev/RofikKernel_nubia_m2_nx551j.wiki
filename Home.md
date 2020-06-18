@@ -30,24 +30,24 @@
 changes
  StablePlus Version 
 Version 1.0 
--unlocking some TCP Congestion (Like westwood, veno for better network speed) 
--enable zram comppression in LZ4 for better ram swap 
--Add USB joystik Dragonrise (dualshock joystick are mass produced in China) 
+#-unlocking some TCP Congestion (Like westwood, veno for better network speed) 
+#-enable zram comppression in LZ4 for better ram swap 
+#-Add USB joystik Dragonrise (dualshock joystick are mass produced in China) 
 Russian 
--Small changes 
+#-Small changes 
 CPU hOTPLUG 
 -Add AIO (all in one hotplug) 
 alarm 
--introduction various equipment PowerOff alarm (but does not work, the phone is not reset, because the kernel 3.18.140 removed lockout reset feature) 
+#-introduction various equipment PowerOff alarm (but does not work, the phone is not reset, because the kernel 3.18.140 removed lockout reset feature) 
 
 
 [B] Experimental Version [ / B] 
 Version 1.1-a 
--minor changes 
+#-minor changes 
 CPU HOTPLUG 
--Add AIO (ALL in one hotplug) 
+#-Add AIO (ALL in one hotplug) 
 Alarm
--implementation various PowerOff alarm technique (but not work yed, phone donot restart, because in kernel 3.18.140 they deleted reset block function) 
+#-implementation various PowerOff alarm technique (but not work yed, phone donot restart, because in kernel 3.18.140 they deleted reset block function) 
 
 
 Version 1.1 - 
