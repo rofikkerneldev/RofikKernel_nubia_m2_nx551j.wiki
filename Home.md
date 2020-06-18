@@ -22,16 +22,13 @@
 ### ## -Reboot
 
 
-new RofikKernel Add another Stableplus assembly name, the same as Stock (from los16), but with some minimal features like joystik, Reenabled, etc.
-and the experimental version is a kernel with heavy changes like add-hotplug processor , governor, setup, etc.
 
 
 
-Download
-download Googledrive
+
 
 changes
-[B] StablePlus Version [/ B] 
+ StablePlus Version 
 Version 1.0 
 -unlocking some TCP Congestion (Like westwood, veno for better network speed) 
 -enable zram comppression in LZ4 for better ram swap 
@@ -41,7 +38,7 @@ Russian
 CPU hOTPLUG 
 -Add AIO (all in one hotplug) 
 alarm 
--introduction various equipment PowerOff anxiety (but does not work, the phone is not reset, because the kernel 3.18.140 removed lockout reset feature) 
+-introduction various equipment PowerOff alarm (but does not work, the phone is not reset, because the kernel 3.18.140 removed lockout reset feature) 
 
 
 [B] Experimental Version [ / B] 
