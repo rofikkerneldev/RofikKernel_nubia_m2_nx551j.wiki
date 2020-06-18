@@ -69,6 +69,7 @@ Add msm8953 voltage control
 
 * CPU GOVERNOR 
 -elementalX v2 
+# 
 -relaxed 
 -chill 
 -electron 
